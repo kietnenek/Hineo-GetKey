@@ -1,349 +1,127 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>KIET&KTMOD </title>
-    <meta name="description" content="">
-    <meta name="keywords" content="">
-    <meta name="author" content="Anh Tuấn AOV">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://anhtuanaov.com/">
-    <link rel="icon" href="https://anhtuanaov.com/uploads/intro/1787116371_655f7a83e29924f1.png" type="image/png">
-    <link rel="shortcut icon" href="https://anhtuanaov.com/uploads/intro/1787116371_655f7a83e29924f1.png" type="image/x-icon">
-    <link rel="apple-touch-icon" href="https://anhtuanaov.com/uploads/intro/1787116371_655f7a83e29924f1.png">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="zackaov">
-    <meta property="og:url" content="https://anhtuanaov.com/">
-    <meta property="og:title" content="Anh Tuấn AOV">
-    <meta property="og:description" content="">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Anh Tuấn AOV">
-    <meta name="twitter:description" content="">
-    <link rel="preload" as="image" href="https://anhtuanaov.com/uploads/intro/1787116385_f3789898a9533c7c.jpeg" fetchpriority="high">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700;800&display=swap">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="https://anhtuanaov.com/assets/css/style.2.0.css?v=1781711204">
-<script src="https://w.soundcloud.com/player/api.js"></script></head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Key</title>
+
+<style>
+  :root {
+    --bg: #0f1720;
+    --card: #1a2333;
+    --accent: #ffcc00;
+    --muted: #94a3b8;
+  }
+  body {
+    background: var(--bg);
+    font-family: "Segoe UI", sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 15px;
+  }
+  h1 {
+    color: var(--accent);
+    margin-bottom: 20px;
+    text-align: center;
+    line-height: 1.4;
+  }
+
+  .task {
+    background: var(--card);
+    padding: 14px 18px;
+    border-radius: 12px;
+    margin: 10px 0;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(0,0,0,0.25);
+    transition: 0.25s;
+  }
+
+  button {
+    background: var(--accent);
+    color: black;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+  }
+
+  button:active {
+    transform: scale(0.96);
+  }
+
+  button:disabled {
+    background: #555;
+    color: #222;
+    cursor: not-allowed;
+  }
+
+  .hidden {
+    display: none;
+  }
+</style>
+</head>
 <body>
-    <main role="main">
-        <!-- NAV -->
-        <nav class="zackaov-nav" aria-label="Điều hướng chính">
-            <button class="zackaov-bell-btn" id="zackaov-bell-btn" aria-label="Thông báo">
-                <i class="fas fa-bell"></i>
-                            </button>
-            <button class="zackaov-theme-btn" id="zackaov-theme-toggle" onclick="vtToggleTheme()" aria-label="Chuyển chế độ tối/sáng">
-                <i class="bi bi-sun-fill zackaov-theme-icon" id="zackaov-theme-icon"></i>
-            </button>
-        </nav>
 
-        <!-- NOTIFICATION POPUP -->
-        <div id="zackaov-notif-overlay" class="zackaov-notif-overlay" onclick="vtCloseNotif(event)"></div>
-        <div id="zackaov-notif-panel" class="zackaov-notif-panel">
-            <div class="zackaov-notif-header">
-                <span><i class="fas fa-bell"></i> Thông Báo</span>
-                <button onclick="vtCloseNotif()" class="zackaov-notif-close"><i class="fas fa-xmark"></i></button>
-            </div>
-            <div class="zackaov-notif-body">
-                                <div class="zackaov-notif-empty"><i class="fas fa-bell-slash"></i><br>Chưa có thông báo</div>
-                            </div>
-        </div>
+<h1>🎯 Hoàn thành nhiệm vụ để mở khóa</h1>
 
-        <!-- AVATAR -->
-        <div class="zackaov-avatar-wrap">
-            <img class="zackaov-avatar" src="https://ibb.co/zzrRJQR" alt="Ảnh đại diện Anh Tuấn AOV" fetchpriority="high" width="120" height="120">
-                    </div>
+<div class="task">
+  <p><b>Bước 1:</b> Bình Luận Video</p>
+  <button id="task1" onclick="completeTask(1,'https://youtu.be/W9mwZ8QQV5g?si=mo5quJFp560gER2D')">Click</button>
+</div>
 
-        <!-- NAME & HEADLINE -->
-        <p class="zackaov-iam">Hi, i am</p>
-        <h1 class="zackaov-name">
-            Nhi Mod           <img class="zackaov-verify" src="https://i.imgur.com/t23EGhu.png" alt="verified" width="27" height="27">
-        </h1>
-        <p class="zackaov-headline">and I'm a <span id="typed-text" class="zackaov-gradient-text">Gamer</span></p>
+<div class="task hidden" id="task2box">
+  <p><b>Bước 2:</b> Join Group Telegram</p>
+  <button id="task2" onclick="completeTask(2,'https://t.me/tumadammod')">Click</button>
+</div>
 
-        <!-- SOCIALS -->
-        <div class="zackaov-socials">
-                            <a href="https://t.me/đéo có" class="zackaov-social-item" target="_blank" rel="noopener noreferrer" aria-label="Mạng xã hội">
-                    <img src="https://i.imgur.com/1NIGnGr.png" alt="Social" width="40" height="40">
-                </a>
-                            <a href="https://www.youtube.com/coming soon" class="zackaov-social-item" target="_blank" rel="noopener noreferrer" aria-label="Mạng xã hội">
-                    <img src="https://i.imgur.com/Lc5cN3Y.png" alt="Social" width="40" height="40">
-                </a>
-                            <a href="https://discord.com/invite/BhRHcanpw" class="zackaov-social-item" target="_blank" rel="noopener noreferrer" aria-label="Mạng xã hội">
-                    <img src="https://i.imgur.com/2eF1bJx.png" alt="Social" width="40" height="40">
-                </a>
-                    </div>
+<div class="task hidden" id="task3box">
+  <p><b>Bước 3:</b> Click đợi 5s</p>
+  <button id="task3" onclick="completeTask(3,'https://www.effectivegatecpm.com/w3hh8qv3vd?key=4080ee2c674e1de17af869cd1dde7864')">Click</button>
+</div>
 
-        <!-- LINK BOXES -->
-        <div class="zackaov-linkbox-section">
-                        <div>
-                <div class="zackaov-linkbox">
-                                        <div class="zackaov-linkbox-item">
-                        <p class="zackaov-linkbox-title">Websiter Bán Key Tự Động</p>
-                        <a href="https://t.me/suppotaov" class="zackaov-link-btn zackaov-link-type" target="_blank" rel="noopener" aria-label="Websiter Bán Key Tự Động">
-                            <span class="svg-icon" aria-hidden="true"><i class="fa-solid fa-up-right-from-square" style="font-size:25px;line-height:35px;display:block;width:35px;height:35px;text-align:center"></i></span>
-                        </a>
-                    </div>
-                                       
-                    </div>
-                                    </div>
-            </div>
-                    </div>
+<div class="task hidden" id="unlockBox">
+  <p><b>🔓 Link Get Key</b></p>
+  <button onclick="location.href='https://getkey.duongmods.com/getkey/go.php?slot=2'">Link Chính</button>
+  <br><br>
+  <button onclick="location.href='">Link Phụ(Nếu Links Chính Lỗi)</button>
+</div>
 
-        <!-- CATEGORY TABS -->
-        
-        <!-- APP GROUPS -->
-        <section class="zackaov-app-section" aria-label="Danh sách ứng dụng">
-                            <div class="zackaov-group-block" id="group-6">
-                <h2 class="zackaov-section-title">
-                    HACK MAP V1                                    </h2>
-                                <div class="zackaov-app-list">
-                                                                    <div class="zackaov-app-entry">
-                        <div class="zackaov-app-item">
-                            <div class="zackaov-app-info">
-                                <div class="zackaov-app-icon-wrap">
-                                    <img src="https://i.imgur.com/brT8hka.png" alt="Hack Map ( Mod + Map)" width="58" height="58" loading="lazy">
-                                </div>
-                                <div>
-                                    <span class="zackaov-app-name">
-                                        Hack Map ( Mod + Map)                                    </span>
-                                                                            <span class="zackaov-app-desc">
-                                            Cập nhật ngày 1/10                                        </span>
-                                                                        <span class="zackaov-meta-row">
-                                                                                    <span class="zackaov-platform-badge zackaov-platform-ios"><i class="fab fa-apple"></i> iOS</span>
-                                                                                                                                                                    <button type="button" class="zackaov-preview-btn" onclick="vtOpenPreview(["/uploads/previews/1787123633_9c20f3bc045c4e76.png","/uploads/previews/1787123633_f88951f1628ac66c.png","/uploads/previews/1787123633_692d2aacb6d31454.png"], "Hack Map ( Mod + Map)")">
-                                                <i class="bi bi-images"></i> Preview
-                                            </button>
-                                                                            </span>
-                                </div>
-                            </div>
-                            <button class="zackaov-download-btn " aria-label="Tải xuống Hack Map ( Mod + Map)" onclick="window.open('https://appinstall.cloud/install/03vr6eix4444','_blank')">
-                                <span class="svg-icon">
-<svg style="width:100%;height:100%;vertical-align:middle;overflow:hidden" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
-  <defs><linearGradient id="zkIconGrad" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#4a6cf7"></stop><stop offset="1" stop-color="#b983ff"></stop>
-  </linearGradient></defs>
-  <path fill="url(#zkIconGrad)" d="M691.3 693.9c-24.7 0-44.8-20-44.8-44.8 0-24.7 20-44.8
-    44.8-44.8h40c190.6 0 176.8-274.4.2-268.1C671.2 37.2 208 145.1
-    299 445c-93-73.9-204.6 69.2-109.6 139.8 67.2 49.9 188.5-18.4
-    188.5 64.3 0 56.3-63.9 44.8-125.3 44.8-149.3 0-241.3-159.3-155.8-281.1
-    40.8-58.2 104.9-72.6 104.9-72.6C231.4 111.3 492.7-9.5 686.2 120c83.1
-    55.6 114.5 136.9 114.5 136.9 48.8 14.8 90.7 45.6 119.2 86.4
-    96 137.3 21.5 350.6-228.6 350.6zM514.2 335.8c.2 0 .3.1.5.1s.3-.1.5-.1h-1zm177.1
-    421.1c0-17.5-45.8-17.3-63.3.1l-32.8 32.9c-14.1 14.1-38.2
-    4.2-38.2-15.8V380.6c0-24.5-17.9-44.4-42.3-44.7-24.5.3-47.2 20.1-47.2
-    44.7v393.5c0 19.9-24.1 29.9-38.2 15.8l-32.8-42.1c-17.5-17.5-45.3-9.3-62.8-9.3h-.2
-    c-17.5 44.8-17.6 55.1-.1 72.6L449 931.5c35 35 91.6 37.3 126.6 2.3l115.7-114.6
-    c17.5-17.5 0-45.2 0-62.7v.4z"></path>
-</svg></span>
-                            </button>
-                        </div>
-                        </div>
-                                                                    <div class="zackaov-app-entry">
-                        <div class="zackaov-app-item">
-                            <div class="zackaov-app-info">
-                                <div class="zackaov-app-icon-wrap">
-                                    <img src="https://i.imgur.com/NFkfozi.jpeg" alt="Get Key Hack Map" width="58" height="58" loading="lazy">
-                                </div>
-                                <div>
-                                    <span class="zackaov-app-name">
-                                        Get Key Hack Map                                    </span>
-                                                                            <span class="zackaov-auto-time">19:22:26 29/08/2026</span>
-                                                                        <span class="zackaov-meta-row">
-                                                                                                                                                            </span>
-                                </div>
-                            </div>
-                            <button class="zackaov-download-btn zackaov-link-type" aria-label="Trụy cập Get Key Hack Map" onclick="window.open('https://authtool.app/get-key?code=54b4e27f-401f-45fe-b793-3829703bfab2','_blank')">
-                                <span class="svg-icon"><i class="fa-solid fa-up-right-from-square" style="font-size:25px;line-height:35px;display:block;width:35px;height:35px;text-align:center"></i></span>
-                            </button>
-                        </div>
-                        </div>
-                                    </div>
-                </div>
-                            <div class="zackaov-group-block" id="group-7">
-                <h2 class="zackaov-section-title">
-     
-                    HACK MAP ADR                                    </h2>
-                                <div class="zackaov-app-list">
-                                                                    <div class="zackaov-app-entry">
-                        <div class="zackaov-app-item">
-                            <div class="zackaov-app-info">
-                                <div class="zackaov-app-icon-wrap">
-                                    <img src="https://i.imgur.com/gBcCksx.jpeg" alt="Hack Map Android" width="58" height="58" loading="lazy">
-                                </div>
-                                <div>
-                                    <span class="zackaov-app-name">
-                                        Hack Map Android                                    </span>
-                                                                            <span class="zackaov-app-desc">
-                                            Cập nhật ngày 1/10                                        </span>
-                                                                        <span class="zackaov-meta-row">
-                                                                                                                            <span class="zackaov-platform-badge zackaov-platform-android"><i class="bi bi-android2"></i> Android</span>
-                                                                                                                            <button type="button" class="zackaov-preview-btn" onclick="vtOpenPreview(["/uploads/previews/1787299995_b231e97e74261b36.jpeg","/uploads/previews/1787299995_393bbca72a7fcaac.jpeg","/uploads/previews/1787299995_e8976df519c869b4.jpeg","/uploads/previews/1787299995_e6bd0ae4f1c18345.jpeg"], "Hack Map Android")">
-                                                <i class="bi bi-images"></i> Preview
-                                            </button>
-                                                                            </span>
-                                </div>
-                            </div>
-                            <button class="zackaov-download-btn " aria-label="Tải xuống Hack Map Android" onclick="window.open('https://ipas.cc/bqopdv','_blank')">
-                                <span class="svg-icon">
-<svg style="width:100%;height:100%;vertical-align:middle;overflow:hidden" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
-  <defs><linearGradient id="zkIconGrad" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#4a6cf7"></stop><stop offset="1" stop-color="#b983ff"></stop>
-  </linearGradient></defs>
-  <path fill="url(#zkIconGrad)" d="M691.3 693.9c-24.7 0-44.8-20-44.8-44.8 0-24.7 20-44.8
-    44.8-44.8h40c190.6 0 176.8-274.4.2-268.1C671.2 37.2 208 145.1
-    299 445c-93-73.9-204.6 69.2-109.6 139.8 67.2 49.9 188.5-18.4
-    188.5 64.3 0 56.3-63.9 44.8-125.3 44.8-149.3 0-241.3-159.3-155.8-281.1
-    40.8-58.2 104.9-72.6 104.9-72.6C231.4 111.3 492.7-9.5 686.2 120c83.1
-    55.6 114.5 136.9 114.5 136.9 48.8 14.8 90.7 45.6 119.2 86.4
-    96 137.3 21.5 350.6-228.6 350.6zM514.2 335.8c.2 0 .3.1.5.1s.3-.1.5-.1h-1zm177.1
-    421.1c0-17.5-45.8-17.3-63.3.1l-32.8 32.9c-14.1 14.1-38.2
-    4.2-38.2-15.8V380.6c0-24.5-17.9-44.4-42.3-44.7-24.5.3-47.2 20.1-47.2
-    44.7v393.5c0 19.9-24.1 29.9-38.2 15.8l-32.8-42.1c-17.5-17.5-45.3-9.3-62.8-9.3h-.2
-    c-17.5 44.8-17.6 55.1-.1 72.6L449 931.5c35 35 91.6 37.3 126.6 2.3l115.7-114.6
-    c17.5-17.5 0-45.2 0-62.7v.4z"></path>
-</svg></span>
-                            </button>
-                        </div>
-                        </div>
-                                                                    <div class="zackaov-app-entry">
-                        <div class="zackaov-app-item">
-                            <div class="zackaov-app-info">
-                                <div class="zackaov-app-icon-wrap">
-                                    <img src="https://i.imgur.com/NFkfozi.jpeg" alt="Get Key Hack Map Adr" width="58" height="58" loading="lazy">
-                                </div>
-                                <div>
-                                    <span class="zackaov-app-name">
-                                        Get Key Hack Map Adr                                    </span>
-                                                                            <span class="zackaov-auto-time">19:22:26 29/08/2026</span>
-                                                                        <span class="zackaov-meta-row">
-                                                                                                                                                            </span>
-                                </div>
-                            </div>
-                            <button class="zackaov-download-btn zackaov-link-type" aria-label="Trụy cập Get Key Hack Map Adr" onclick="window.open('https://duymmo.io.vn/ctvkey/jian.php','_blank')">
-                                <span class="svg-icon"><i class="fa-solid fa-up-right-from-square" style="font-size:25px;line-height:35px;display:block;width:35px;height:35px;text-align:center"></i></span>
-                            </button>
-                        </div>
-                        </div>
-                                    </div>
-                </div>
-                            <div class="zackaov-group-block" id="group-11">
-                <h2 class="zackaov-section-title">
-                    FILE MOD                                    </h2>
-                                <div class="zackaov-app-list">
-                                                                    <div class="zackaov-app-entry">
-                        <div class="zackaov-app-item">
-                            <div class="zackaov-app-info">
-                                <div class="zackaov-app-icon-wrap">
-                                    <img src="https://i.imgur.com/ItHl7Ir.png" alt="File Mod 35 Skin V11" width="58" height="58" loading="lazy">
-                                </div>
-                                <div>
-                                    <span class="zackaov-app-name">
-                                        File Mod 35 Skin V11                                    </span>
-                                                                            <span class="zackaov-app-desc">
-                                            29/08/2026                                        </span>
-                                                                        <span class="zackaov-meta-row">
-                                                                                                                                                            </span>
-                                </div>
-                            </div>
-                            <button class="zackaov-download-btn " aria-label="Tải xuống File Mod 35 Skin V11" onclick="window.open('https://ontops.link/y1DsfQ8','_blank')">
-                                <span class="svg-icon">
-<svg style="width:100%;height:100%;vertical-align:middle;overflow:hidden" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
-  <defs><linearGradient id="zkIconGrad" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#4a6cf7"></stop><stop offset="1" stop-color="#b983ff"></stop>
-  </linearGradient></defs>
-  <path fill="url(#zkIconGrad)" d="M691.3 693.9c-24.7 0-44.8-20-44.8-44.8 0-24.7 20-44.8
-    44.8-44.8h40c190.6 0 176.8-274.4.2-268.1C671.2 37.2 208 145.1
-    299 445c-93-73.9-204.6 69.2-109.6 139.8 67.2 49.9 188.5-18.4
-    188.5 64.3 0 56.3-63.9 44.8-125.3 44.8-149.3 0-241.3-159.3-155.8-281.1
-    40.8-58.2 104.9-72.6 104.9-72.6C231.4 111.3 492.7-9.5 686.2 120c83.1
-    55.6 114.5 136.9 114.5 136.9 48.8 14.8 90.7 45.6 119.2 86.4
-    96 137.3 21.5 350.6-228.6 350.6zM514.2 335.8c.2 0 .3.1.5.1s.3-.1.5-.1h-1zm177.1
-    421.1c0-17.5-45.8-17.3-63.3.1l-32.8 32.9c-14.1 14.1-38.2
-    4.2-38.2-15.8V380.6c0-24.5-17.9-44.4-42.3-44.7-24.5.3-47.2 20.1-47.2
-    44.7v393.5c0 19.9-24.1 29.9-38.2 15.8l-32.8-42.1c-17.5-17.5-45.3-9.3-62.8-9.3h-.2
-    c-17.5 44.8-17.6 55.1-.1 72.6L449 931.5c35 35 91.6 37.3 126.6 2.3l115.7-114.6
-    c17.5-17.5 0-45.2 0-62.7v.4z"></path>
-</svg></span>
-                            </button>
-                        </div>
-                        </div>
-                                    </div>
-                </div>
-                            <div class="zackaov-group-block" id="group-9">
-                <h2 class="zackaov-section-title">
-                    HƯỚNG DẪN                                    </h2>
-                                <div class="zackaov-app-list">
-                                                                    <div class="zackaov-app-entry">
-                        <div class="zackaov-app-item">
-                            <div class="zackaov-app-info">
-                                <div class="zackaov-app-icon-wrap">
-                                    <img src="https://i.imgur.com/Lc5cN3Y.png" alt="Hướng Dẫn Cài Đặt Game" width="58" height="58" loading="lazy">
-                                </div>
-                                <div>
-                                    <span class="zackaov-app-name">
-                                        Hướng Dẫn Cài Đặt Game                                    </span>
-                                                                            <span class="zackaov-auto-time">19:22:26 29/08/2026</span>
-                                                                        <span class="zackaov-meta-row">
-                                                                                                                                                            </span>
-                                </div>
-                            </div>
-                            <button class="zackaov-download-btn zackaov-link-type" aria-label="Trụy cập Hướng Dẫn Cài Đặt Game" onclick="window.open('https://youtu.be/VLUvhkmNKv0?si=6Dp3jD9aYsmLKu3M','_blank')">
-                                <span class="svg-icon"><i class="fa-solid fa-up-right-from-square" style="font-size:25px;line-height:35px;display:block;width:35px;height:35px;text-align:center"></i></span>
-                            </button>
-                        </div>
-                        </div>
-                                    </div>
-                </div>
-                    </section>
+<script>
+function completeTask(step, url) {
 
-        <!-- PREVIEW LIGHTBOX -->
-        <div id="zackaov-preview-modal" class="zackaov-preview-modal" onclick="vtClosePreview(event)">
-            <button type="button" class="zackaov-preview-close" onclick="vtClosePreview()" aria-label="Đóng"><i class="fas fa-xmark"></i></button>
-            <div id="zackaov-preview-title" class="zackaov-preview-title"></div>
-            <div class="zackaov-preview-stage">
-                <img id="zackaov-preview-img" src="" alt="Preview" draggable="false">
-            </div>
-            <div class="zackaov-preview-nav">
-                <button type="button" class="zackaov-preview-arrow" onclick="vtPreviewPrev()" aria-label="Ảnh trước"><i class="fas fa-arrow-left"></i></button>
-                <div id="zackaov-preview-dots" class="zackaov-preview-dots"></div>
-                <button type="button" class="zackaov-preview-arrow" onclick="vtPreviewNext()" aria-label="Ảnh sau"><i class="fas fa-arrow-right"></i></button>
-            </div>
-        </div>
+  window.open(url, '_blank');
 
-        <!-- SNOW -->
-        <!--<div id="snows" aria-hidden="true"></div>-->
-        
-        <!-- MUSIC PLAYER -->
-        <div class="zackaov-skill">
-            <div class="zackaov-music-player">
-                <div class="zackaov-disc-outer playing">
-                    <iframe id="sc-widget" scrolling="no" frameborder="no" allow="autoplay" src="" style="position:absolute;inset:0;width:100%;height:100%;opacity:0;border-radius:50%;pointer-events:none;" title="SoundCloud Player"></iframe>
-                    <div class="zackaov-disc-wrap">
-                        <div class="zackaov-disc playing" id="zackaov-disc" style="background-image: url("https://i1.sndcdn.com/artworks-S5fVRCpTnhVZQoTF-b3vxzg-t500x500.jpg");">
-                            <div class="zackaov-disc-loading" id="zackaov-disc-loading" style="display: none;">
-                                <i class="fas fa-headphones"></i>
-                            </div>
-                        </div>
-                    </div>
-                <span class="zackaov-note" style="color: rgb(255, 217, 61); --nx: 1.4px; --nr: 9.3deg; left: 51.014512%; top: 104.990643%; transform: translate(-50%, -50%);">♩</span><span class="zackaov-note" style="color: rgb(255, 107, 157); --nx: -38.1px; --nr: -2.7deg; left: 22.139794%; top: 97.421608%; transform: translate(-50%, -50%);">♩</span><span class="zackaov-note" style="color: rgb(255, 217, 61); --nx: -49.3px; --nr: 12.5deg; left: 10.652747%; top: 88.429073%; transform: translate(-50%, -50%);">♪</span></div>
-                <div class="zackaov-track-info">
-                    <div class="zackaov-track-title" id="zackaov-track-title">Y QUE FUE X MỞ LÒNG VÌ AI</div>
-                    <div class="zackaov-track-artist" id="zackaov-track-artist">quangbi</div>
-                </div>
-                <div class="zackaov-progress-wrap">
-                    <span class="zackaov-time" id="zackaov-time-cur">00:58</span>
-                    <div class="zackaov-progress-track" id="zackaov-progress-track">
-                        <div class="zackaov-progress-fill" id="zackaov-progress-fill" style="width: 22.081268%;"></div>
-                    </div>
-                    <span class="zackaov-time" id="zackaov-time-total">04:23</span>
-                </div>
-                <div class="zackaov-controls">
-                    <button class="zackaov-ctrl-btn" onclick="vtMusicPrev()" aria-label="Bài trước"><i class="fas fa-backward"></i></button>
-                    <button class="zackaov-play-btn" id="zackaov-play-btn" onclick="vtMusicToggle()" aria-label="Phát/Dừng">
-                        <i class="fas fa-pause" id="zackaov-play-icon"></i>
-                    </button>
-                    <button class="zackaov-ctrl-btn" onclick="vtMusicNext()" aria-label="Bài tiếp"><i class="fas fa-forward"></i></button>
+  const btn = document.getElementById(`task${step}`);
+  btn.disabled = true;
+
+  let countdown = 3;
+  btn.textContent = `Đang kiểm tra... (${countdown})`;
+
+  const timer = setInterval(() => {
+    countdown--;
+    if (countdown > 0) {
+      btn.textContent = `Đang kiểm tra... (${countdown})`;
+    } else {
+      clearInterval(timer);
+      btn.textContent = "✅ Hoàn thành";
+
+      if (step < 3) {
+        document.getElementById(`task${step+1}box`).classList.remove("hidden");
+      } else {
+        document.getElementById("unlockBox").classList.remove("hidden");
+      }
+    }
+  }, 1000);
+}
+</script>
+
+<script async src="//pl26947935.effectivegatecpm.com/a3/ff/2e/a3ff2eb3e4415ce00aed34eeedefbeee.js"></script>
+
+</body>
 </html>
